@@ -1,0 +1,39 @@
+src/_navbar.md
+  5bcf6a9ff979fcd0 8
+src/_sidebar.md
+  5bcf6a9ff979fcd0 3
+src/Apple/AppleID国区限制与AppStore账号受限.md
+  5bcf6a9ff979fcd0 1-66
+SUMMARY.md
+  5bcf6a9ff979fcd0 107-110
+src/Apple/_sidebar.md
+  5bcf6a9ff979fcd0 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.9.9",
+  "base_commit_sha": "0fde77e50dab52160e0daea9032058b57560f801",
+  "prompts": {
+    "5bcf6a9ff979fcd0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c556-6ae9-7b53-8a7f-ec34101a6197",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "zhangweiyue <zhangweiyue@cvte.com>",
+      "messages": [],
+      "total_additions": 75,
+      "total_deletions": 2,
+      "accepted_lines": 73,
+      "overriden_lines": 0,
+      "messages_url": "https://gitai.cvte.com/cas/3934e28d49debb9375e20db605541cfd7507c88e72a29e3c59142b1f21afdd10",
+      "token_usage": {
+        "input_tokens": 363860,
+        "output_tokens": 111395,
+        "cache_read_tokens": 18854656,
+        "cache_creation_tokens": null,
+        "total_cost": null
+      }
+    }
+  }
+}
