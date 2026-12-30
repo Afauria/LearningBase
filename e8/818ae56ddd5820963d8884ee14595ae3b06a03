@@ -1,0 +1,37 @@
+src/AI/_sidebar.md
+  5dd541e4c868ac96 1
+SUMMARY.md
+  5dd541e4c868ac96 6-9
+src/_sidebar.md
+  5dd541e4c868ac96 6
+src/AI/AI概念.md
+  5dd541e4c868ac96 1-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.9.9",
+  "base_commit_sha": "e8818ae56ddd5820963d8884ee14595ae3b06a03",
+  "prompts": {
+    "5dd541e4c868ac96": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c64c-8628-7dc1-9149-cf1fdfe93514",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "zhangweiyue <zhangweiyue@cvte.com>",
+      "messages": [],
+      "total_additions": 39,
+      "total_deletions": 2,
+      "accepted_lines": 37,
+      "overriden_lines": 0,
+      "messages_url": "https://gitai.cvte.com/cas/9e47a69dcb47caf14d37b664400ddbf40a24b6c29483ba50004b9ecdb33d0545",
+      "token_usage": {
+        "input_tokens": 161345,
+        "output_tokens": 38306,
+        "cache_read_tokens": 3865088,
+        "cache_creation_tokens": null,
+        "total_cost": null
+      }
+    }
+  }
+}
