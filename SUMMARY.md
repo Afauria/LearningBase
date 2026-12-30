@@ -5,7 +5,12 @@
 
 ## AI
 
+* [AI学习](AI/README.md)
 * [AI概念](AI/AI概念.md)
+* [AI对话技巧](AI/AI对话技巧.md)
+* [Agent Skills](AI/AgentSkills.md)
+* [SDD开发实践](AI/SDD开发实践.md)
+* [提示词案例](AI/提示词案例.md)
 
 ## JAVA
 
