@@ -3,6 +3,10 @@
 * [首页](README.md)
 * [站点说明](GUIDE.md)
 
+## AI
+
+* [AI概念](AI/AI概念.md)
+
 ## JAVA
 
 * [面向对象🔥](Java/面向对象.md)
