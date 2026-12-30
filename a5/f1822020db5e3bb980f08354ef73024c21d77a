@@ -1,0 +1,31 @@
+AGENTS.md
+  887ed8246e17fe8d 1-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.9.9",
+  "base_commit_sha": "a5f1822020db5e3bb980f08354ef73024c21d77a",
+  "prompts": {
+    "887ed8246e17fe8d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c6ca-54e7-7d91-a49f-2815c21dc527",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "zhangweiyue <zhangweiyue@cvte.com>",
+      "messages": [],
+      "total_additions": 87,
+      "total_deletions": 2,
+      "accepted_lines": 85,
+      "overriden_lines": 0,
+      "messages_url": "https://gitai.cvte.com/cas/8d24c755b19a8a68078df4e342b7dbb377a5d0b70624196d18e8c2e09aac1fc9",
+      "token_usage": {
+        "input_tokens": 84757,
+        "output_tokens": 15599,
+        "cache_read_tokens": 1671424,
+        "cache_creation_tokens": null,
+        "total_cost": null
+      }
+    }
+  }
+}
