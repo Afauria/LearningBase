@@ -37,7 +37,7 @@
 	<a href="https://github.com/Afauria">
 		<img src="https://img.shields.io/badge/author-Afauria-red.svg" />
 	</a>
-	<a href="https://blog.afauria.xyz/">
+	<a href="https://blog.afauria.top/">
 		<img src="https://img.shields.io/badge/📖博客地址-brightness.svg" />
 	</a>
 </div>

@@ -13,7 +13,7 @@
 4. 安装GitBook插件：`gitbook install`
 5. `gitbook serve`本地运行Gitbook，会打包到`_book`文件夹中，将`_book`添加到`.gitignore`
 6. `gitbook build . docs`打包到`docs`文件夹中，用于部署到`GitHub Pages`中。（不指定路径会打包到`_book`文件夹中）
-7. GitHub上`Settings-Pages`里面配置，选择`docs`目录，即可访问`https://afauria.github.io/<仓库名称>/`，由于绑定了域名，因此也可以访问`https://blog.afauria.xyz/KnowledgeTree/`
+7. GitHub上`Settings-Pages`里面配置，选择`docs`目录，即可访问`https://afauria.github.io/<仓库名称>/`，由于绑定了域名，因此也可以访问`https://blog.afauria.top/KnowledgeTree/`
 
 ## 插件列表
 
