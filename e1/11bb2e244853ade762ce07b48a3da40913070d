@@ -1,0 +1,47 @@
+src/GitBook.md
+  887ed8246e17fe8d 16
+src/_sidebar.md
+  887ed8246e17fe8d 6
+src/设计模式/面向对象基本原则.md
+  887ed8246e17fe8d 486
+src/Android/Android基础/跨平台.md
+  887ed8246e17fe8d 1
+src/Android/Android基础/组件化.md
+  887ed8246e17fe8d 1
+src/架构设计/架构设计.md
+  887ed8246e17fe8d 1
+src/_coverpage.md
+  887ed8246e17fe8d 40
+src/Android/Android性能/README.md
+  887ed8246e17fe8d 1
+src/设计模式/UML.md
+  887ed8246e17fe8d 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.9.9",
+  "base_commit_sha": "e111bb2e244853ade762ce07b48a3da40913070d",
+  "prompts": {
+    "887ed8246e17fe8d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c6ca-54e7-7d91-a49f-2815c21dc527",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "zhangweiyue <zhangweiyue@cvte.com>",
+      "messages": [],
+      "total_additions": 9,
+      "total_deletions": 9,
+      "accepted_lines": 9,
+      "overriden_lines": 0,
+      "messages_url": "https://gitai.cvte.com/cas/e84616ef5e11742d5571b7e02526483d08819ce2493ff45ece7044a8a650baf8",
+      "token_usage": {
+        "input_tokens": 65365,
+        "output_tokens": 7022,
+        "cache_read_tokens": 711936,
+        "cache_creation_tokens": null,
+        "total_cost": null
+      }
+    }
+  }
+}
